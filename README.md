@@ -6,6 +6,7 @@ I'm a Computer Science student at Ontario Tech University in Oshawa, ON. I build
 
 - **[AI Customer Support Assistant](https://github.com/Ubzzy/ai-customer-support-assistant)**: a chatbot for a small barbershop that answers questions about prices, hours and location from the shop's own info. Python, Streamlit, Gemini API. [Live demo](https://ai-support.streamlit.app/)
 - **[Weather and Location App](https://github.com/Ubzzy/Weather-Geolocation)**: weather for your location or any city, with a Google Map that follows the search. React, OpenWeatherMap, Google Maps. [Live demo](https://ubaid-weather-location.netlify.app/)
+- **[Nurse Patient Portal](https://github.com/Ubzzy/NursePatientApplication)**: a full-stack app where patients log vitals and COVID symptom check-ins and send alerts, and nurses track them on one dashboard. Started as a team project at Centennial; I redesigned and deployed it. React, Node.js, GraphQL, MongoDB. [Live demo](https://nursepatient.netlify.app)
 
 ### Tech
 
